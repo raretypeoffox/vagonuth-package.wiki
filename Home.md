@@ -1,6 +1,6 @@
 Welcome to the Vagonuth AVATAR Package wiki!
 
-This is a Mudlet package for AVATAR (avatar.outland.org:3000) MUD.
+This is a Mudlet package for AVATAR  MUD (avatar.outland.org:3000).
 
 Install by typing the following command in the Mudlet command line. It's recommend you create a new clean profile in Mudlet before installing.
 
