@@ -11,11 +11,36 @@
 
 Many things can be done by issuing gt \<command\> orders. However, sometimes you need to issue a command directly to a profile. Vagonuth package comes pre-installed with a script called Cross Profile Communication which has the following helpful commands for MDAY:
 
-`#bid <profile_name> <command> - forces a specific profile to perform a command, eg #bid vagonuth wear all`
+`#bid <profile_name> <command>` forces a specific profile to perform a command, eg #bid vagonuth wear all`
 
-`#all <command> - forces all profiles to issue a command, eg #all sleep`
+`#all <command>` forces all profiles to issue a command, eg #all sleep`
 
-`#do <command> - forces all profiles EXCEPT the one you're playing to issue a command, eg #do follow leader`
+`#do <command>` forces all profiles EXCEPT the one you're playing to issue a command, eg #do follow leader`
+
+## Useful Group Leader Commands in VagoPack
+
+`gt preach <spell>` - preaches a priest spell
+
+`gt dance check` checks your BLD's status
+
+`gt max veil` BLD's enter max veil, useful for hard rooms / emergencies
+
+`gt inspire` BLD's swap to inspire
+
+`gt bld sleep` make your BLD's sleep
+
+`gt pick <dir>` picks a lock
+
+`gt get/drop <item> [container]` everyone gets or drops an item, useful for getting rid of junk
+
+`gt ablut/weal all` have the group ablut / wear their equipment
+
+`gt flash <x> / gt tankname <dir>` have your biggest Sor / a tank with autorescue on move in a direction
+
+`gt smith all / deposit all` have all your characters smith or deposit
+
+`gt track <x>` set up your tracker with "autotrack echo" then use your leader to track with gt track <x>
+
 
 ## Hero Group Comp Tips
 
