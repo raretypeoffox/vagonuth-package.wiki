@@ -3,7 +3,7 @@
 ## General Tips
 
 * Preparing ahead of time is the key of having a good mday. Have all your characters geared and as self sufficient as possible. Have a plan of where you want to go and what you want to accomplish.
-* Don't let perfection be the enemy of the good. Your characters don't all need to be optimal. Playing multiple characters all at once means you will not be playing as efficiently as you do when you play one... and that's OK! When I first lorded my mday army, 75% of my characters were still running hero gear and I spent the first few months farming gear for them all.
+* Don't let perfection be the enemy of the good. Your characters don't all need to be optimal. Playing multiple characters all at once means you will not be playing as efficiently as you do when you play one... and that's OK! When I first lorded my mday army, 75% of my characters were still running hero gear and I spent the first few months farming gear for them all. If some of your chars don't have bark/steel, don't worry about it!
 * Use this time to explore areas you've never been and to practice runs that you'd like to try one day but don't want to feel the pressure of running it the first time with others.
 * Be respectful of others. Check if someone is already in an area before running (eg lordrun, eha). Don't camp somewhere too long / offer to leave if someone else is interested. Offer to bring a long a few others that don't mplay if you feel comfortable so they can enjoy a run too.
 
